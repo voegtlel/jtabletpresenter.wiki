@@ -7,4 +7,4 @@ The tool has capabilities to upload live annotations to a server, which students
   * For detailed configuration see [Configuration](Configuration) or [DefaultConfiguration](DefaultConfiguration)
   * For more informations about this project see [IntroductionAndPurpose](IntroductionAndPurpose)
 
-![http://wiki.jtabletpresenter.googlecode.com/git/JTabletPresenter.png](http://wiki.jtabletpresenter.googlecode.com/git/JTabletPresenter.png)
+![JTabletPresenter.png](https://github.com/voegtlel/jtabletpresenter/wiki/JTabletPresenter.png)
