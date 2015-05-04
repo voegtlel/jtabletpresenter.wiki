@@ -65,9 +65,16 @@ The config.ini file has a simple format:
   * `shortcut.tools.document.new.*`: New Document (clear all)
   * `shortcut.tools.document.clearPdf.*`: Clear the background PDF
   * `shortcut.tools.document.openPdf.*`: Open a PDF for the background
+  * `shortcut.tools.screenshotArea.*`: Take a screenshot of an area of the screen
+  * `shortcut.tools.screenshotFull.*`: Take a screenshot of a selectable screen
+  * `shortcut.tools.screenshotDirect.*`: Take a screenshot of the screen under the cursor
   * `shortcut.next.*`: Next page
   * `shortcut.previous.*`: Previous page
   * `shortcut.undo.*`: Undo
   * `shortcut.redo.*`: Redo
   * `shortcut.toggleFullscreen.*`: Toggle fullscreen
   * `shortcut.color.*`: Show color square
+
+### Global Shortcuts
+These define system-wide shortcuts being registered for the running application. Actions are the same as for application shortcuts.
+`shortcut.<action>.global.*`: Where `<action>` is an action from the application shortcuts.
